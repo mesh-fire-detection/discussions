@@ -8,6 +8,8 @@ These outcomes already have maintainers and tracking issues. Follow each issue f
 | Trace a node’s path through its gateway to the backend so a missing reading can be investigated. | [Connection path](https://github.com/mesh-fire-detection/discussions/issues/15) | @wm6000 |
 | Choose a backhaul option to evaluate on a RAK node, with a parts list and power budget. | [Radio module evaluation](https://github.com/mesh-fire-detection/discussions/issues/2) | @mpakunderscore |
 
+The primary maintainers are [@wm6000](https://github.com/wm6000) and [@mpakunderscore](https://github.com/mpakunderscore). Either maintainer can assign an issue or help you find a reviewer.
+
 ## How to track an outcome
 
 Open a component issue in the repository responsible for the change. Use this repository for work that spans repositories or needs a public tracker, including issues for the firmware fork. For work spanning disciplines, assign one person to the overall issue, describe what success looks like, and link the component issues. Close the overall issue when its owner can point to the result, such as a passing integration test or a bench observation with the hardware and firmware revisions.
